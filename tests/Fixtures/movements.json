@@ -1,0 +1,28 @@
+{
+  "pagination": {
+    "nbElementsParPage": 20,
+    "nbTotalElements": 45,
+    "nbTotalPages": 3,
+    "pageCourante": 1
+  },
+  "mouvementsRapportSimplifieOTD": [
+    {
+      "dateCreationMouvement": "2025-07-28T15:45:27.749Z",
+      "typeMouvementResultat": "MODIFICATION",
+      "typeMouvementDemande": "CREATION",
+      "statutMouvement": "OK_ENREGISTREMENT",
+      "referenceOffrePartenaire": "ACO_Offres_OFFRE2025_01",
+      "referenceOffreFT": "182FBZC",
+      "codePartenaire": "FRANCE_TRAVAIL",
+      "intituleOffre": "Recruteur (H/F)",
+      "listeAnomaliesMouvementSimplifieesOTD": [
+        {
+          "libelleAnomalie": "Echec de traitement de mise en qualité",
+          "codeAnomaliePartenaire": 9006,
+          "typeAnomalie": "RJT",
+          "complement": "Champs : codeTypeExpPro"
+        }
+      ]
+    }
+  ]
+}

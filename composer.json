@@ -1,0 +1,40 @@
+{
+    "name": "yoopies/francetravail-php",
+    "description": "France Travail (francetravail.io) API client built on top of Guzzle",
+    "keywords": ["api", "guzzle", "france-travail", "pole-emploi"],
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "AntoineLemaire",
+            "homepage": "https://github.com/AntoineLemaire"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "FranceTravail\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FranceTravail\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^6.5|^7.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "config": {
+        "bin-dir": "bin",
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs-fix": "php-cs-fixer fix"
+    }
+}

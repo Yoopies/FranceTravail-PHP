@@ -1,0 +1,21 @@
+{
+  "pagination": {
+    "nbElementsParPage": 20,
+    "nbTotalElements": 45,
+    "nbTotalPages": 3,
+    "pageCourante": 1
+  },
+  "nonConformitesRapportOTD": [
+    {
+      "dateReceptionFichier": "2025-07-28T15:45:27.749Z",
+      "referenceOffrePartenaire": "ACO_Offres_OFFRE2025_01",
+      "codePartenaire": "FRANCE_TRAVAIL",
+      "anomalieNonConformite": {
+        "libelleAnomalie": "Donnée obligatoire absente ou donnée invalide : Par_nom",
+        "codeAnomaliePartenaire": 1050,
+        "typeAnomalie": "RJT",
+        "complement": "Par_nom"
+      }
+    }
+  ]
+}

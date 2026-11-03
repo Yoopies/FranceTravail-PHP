@@ -1,0 +1,17 @@
+build/
+bin/
+composer.lock
+vendor/
+*.swp
+test_smot.php
+
+###############
+# Externalize #
+###############
+.idea/*
+.php-cs-fixer.cache
+.phpunit.cache/
+.phpunit.result.cache
+.settings
+.DS_Store
+composer.phar
