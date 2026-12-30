@@ -11,7 +11,7 @@ PHP client for the [francetravail.io](https://francetravail.io) partner APIs, bu
 ## Requirements
 
 - PHP 8.2+
-- Guzzle 6.5 or 7
+- Guzzle 7 or 8
 
 ## Installation
 
